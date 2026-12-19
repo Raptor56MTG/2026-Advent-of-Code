@@ -1,4 +1,4 @@
-with open('day_1.txt', 'r') as file:
+with open('day1.txt', 'r') as file:
     numbers = {}
     for line in file:
         number = line.rstrip()
